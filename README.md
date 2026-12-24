@@ -11,7 +11,7 @@
 
 **Full-Stack Engineer · Backend Systems · Applied AI**
 
-I build secure, maintainable web applications, APIs and full-stack products. My work spans client delivery, system design, microservices, and practical DevOps. I also enjoy creative coding and filmmaking.
+I build secure, maintainable web applications, APIs and full-stack products. My work spans client delivery, system design, microservices, and practical DevOps.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sajal%20Singh-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sajal1806) [![X](https://img.shields.io/badge/X-@sazzz__niziyan-171717?style=flat-square&logo=x)](https://x.com/sazzz_niziyan/)
 
@@ -24,6 +24,7 @@ I build secure, maintainable web applications, APIs and full-stack products. My 
 | **[DataSentinel](https://github.com/SazzzNiziyan/DataSentinel)** | Data-focused full-stack application; secure backend architecture and data handling. |
 | **[Claude Atlas](https://github.com/SazzzNiziyan/claude-atlas)** | AI tooling, MCP integrations, automated testing and CI workflows. |
 | **[Auction Marketplace](https://github.com/SazzzNiziyan/Auction-marketplace)** | Full-stack marketplace with auction and real-time application workflows. |
+| **[Creative website](https://github.com/SazzzNiziyan/portfolio)** | Interactive web design and frontend implementation. |
 
 ## Client work
 
@@ -43,9 +44,10 @@ Delivered full-stack features and backend services for client projects, includin
 | **Data** | PostgreSQL, MongoDB, Redis |
 | **Engineering** | System design, microservices, Docker, CI/CD, Git |
 
-## Beyond engineering
+## Education & training
 
-I explore interactive experiences, visual storytelling and filmmaking, bringing a creative perspective to the products I build.
+- B.Tech — BBD, affiliated with AKTU
+- KODR Bootcamp 4.0 — Web development, DevOps, System Design and GenAI
 
 ---
 
