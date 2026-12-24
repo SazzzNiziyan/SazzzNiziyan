@@ -19,16 +19,28 @@ I build secure, maintainable web applications, APIs and full-stack products. My 
 
 ## Selected projects
 
-| Project | Engineering focus |
-| :--- | :--- |
-| **[DataSentinel](https://github.com/SazzzNiziyan/DataSentinel)** | Data-focused full-stack application; secure backend architecture and data handling. |
-| **[Claude Atlas](https://github.com/SazzzNiziyan/claude-atlas)** | AI tooling, MCP integrations, automated testing and CI workflows. |
-| **[Auction Marketplace](https://github.com/SazzzNiziyan/Auction-marketplace)** | Full-stack marketplace with auction and real-time application workflows. |
-| **[Creative website](https://github.com/SazzzNiziyan/portfolio)** | Interactive web design and frontend implementation. |
+| Project | Engineering focus | Website |
+| :--- | :--- | :--- |
+| **[DataSentinel](https://github.com/SazzzNiziyan/datasentinel)** | Incident investigation workflow, secure backend and data handling. | [Demo](https://datasentinel-zjrs.onrender.com/) |
+| **[Claude Atlas](https://github.com/SazzzNiziyan/claude-atlas)** | MCP/tool discovery, learning hub, GenAI services and automated testing. | [Website](https://claude-atlas-web-5pdq.onrender.com/) |
+| **[SOLARIS](https://github.com/SazzzNiziyan/south-handle)** | Interactive 3D environments, immersive frontend and visual effects. | [Website](https://south-handle.vercel.app) |
+| **[Auction Marketplace](https://github.com/SazzzNiziyan/Auction-marketplace)** | Real-time bidding, commerce and application workflows. | [Demo](https://auctionfrontend-gamma.vercel.app/) |
+| **[SchemaFlow](https://github.com/SazzzNiziyan/SchemaFlow)** | MongoDB schema design, visual modelling and code-generation workflows. | [Demo](https://schemaflow-30t1.onrender.com/) |
+| **[Creative website](https://github.com/SazzzNiziyan/portfolio)** | Interactive 3D watercolor web design and frontend implementation. | [Website](https://sazzzniziyan.github.io/portfolio/) |
+| **[Trip Planner](https://github.com/SazzzNiziyan/trip_planner)** | Travel planning and day-wise itinerary workflows. | [Demo](https://trip-planner-6r80.onrender.com/) |
 
 ## Client work
 
-Delivered full-stack features and backend services for client projects, including Fusion Office. I focus on practical architecture, reliable APIs, maintainable code and deployment. Client-owned source code remains with its owners.
+Delivered full-stack features and backend services for client projects, focusing on practical architecture, reliable APIs, maintainable code and deployment.
+
+| Client project | Public website |
+| :--- | :--- |
+| **Fusion Office** | [fusionoffice.online](https://www.fusionoffice.online/) |
+| **MariMail** | [mail.maribiz.ai](https://mail.maribiz.ai/) |
+| **MariBiz** | [maribiz.ai](https://maribiz.ai/) |
+| **NextMentor** | [nextmentor.in](https://nextmentor.in/) |
+
+Client-owned source code remains with its owners.
 
 ## Technical toolkit
 
